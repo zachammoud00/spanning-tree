@@ -1,2 +1,3 @@
-## What Is Spanning Tree Protocol (STP)?
+## What is spanning tree protocol (STP)?
 
+## What problem does STP solve?
